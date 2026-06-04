@@ -1,0 +1,5 @@
+readings_big.csv
+output/
+__pycache__/
+*.pyc
+spark-warehouse/
